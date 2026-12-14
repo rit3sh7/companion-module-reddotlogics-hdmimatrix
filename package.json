@@ -1,31 +1,31 @@
 {
-  "name": "reddotlogics-hdmimatrix",
-  "api_version": "1.0.0",
-  "version": "1.0.2",
-  "keywords": [
-	"HDMI matrix",
-	"matrix", 
-	"16x16",
-   	"8x8",
-    	"RDL",
-   	"red dot logics"
+	"name": "reddotlogics-hdmimatrix",
+	"version": "1.0.2",
+	"keywords": [
+		"HDMI matrix",
+		"matrix",
+		"16x16",
+		"8x8",
+		"RDL",
+		"red dot logics"
 	],
-  "description": "Red Dot Logics 4k HDMI 2.0Matrix 8x8 & 16x16 non seamless Version",
-  "manufacturer": "Red Dot Logics",
-  "product": "RDL-MX4k",
-  "model": ["RDL-MXB1616NS",
-	    "RDL-MX88NS"
-	   ],
-  "shortname": "MX1616/MX88",
-  "homepage": "https://www.reddotlogics.com/",
-  "main": "index.js",
-  "repository": {
-	"type": "git",
-	"url": "git+https://github.com/bitfocus/companion-module-reddotlogics-hdmimatrix.git"
-	}, 
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "author": "Ritesh Patel <Ritesh@RedDotLogics.com>",
-  "license": "MIT"
+	"description": "Red Dot Logics RDL MX4k1616 and RDL MX4K88 HDMI matrices",
+	"manufacturer": "Red Dot Logics",
+	"product": "RDL-MX4k",
+	"model": [
+		"RDL MX4k1616",
+		"RDL MX4K88"
+	],
+	"shortname": "MX1616/MX88",
+	"homepage": "https://www.reddotlogics.com/",
+	"main": "index.js",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/bitfocus/companion-module-reddotlogics-hdmimatrix.git"
+	},
+	"author": "Ritesh Patel <Ritesh@RedDotLogics.com>",
+	"license": "MIT",
+	"dependencies": {
+		"@companion-module/base": "1.11.2"
+	}
 }

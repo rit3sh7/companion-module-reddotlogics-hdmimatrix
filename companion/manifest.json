@@ -1,0 +1,36 @@
+{
+	"id": "reddotlogics-hdmimatrix",
+	"name": "reddotlogics-hdmimatrix",
+	"shortname": "MX1616/MX88",
+	"description": "Red Dot Logics RDL MX4k1616 and RDL MX4K88 HDMI matrices",
+	"version": "1.0.2",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-reddotlogics-hdmimatrix.git",
+	"bugs": "https://github.com/bitfocus/companion-module-reddotlogics-hdmimatrix/issues",
+	"maintainers": [
+		{
+			"name": "Ritesh Patel",
+			"email": "Ritesh@RedDotLogics.com"
+		}
+	],
+	"legacyIds": [],
+	"runtime": {
+		"type": "node22",
+		"api": "nodejs-ipc",
+		"apiVersion": "1.11.2",
+		"entrypoint": "../index.js"
+	},
+	"manufacturer": "Red Dot Logics",
+	"products": [
+		"RDL MX4k1616",
+		"RDL MX4K88"
+	],
+	"keywords": [
+		"HDMI matrix",
+		"matrix",
+		"16x16",
+		"8x8",
+		"RDL",
+		"red dot logics"
+	]
+}
